@@ -14,4 +14,6 @@ To simplify the planning procedure, set the planning params easy_deceleration, e
 
 The planner might produce incomplete paths because it is unable to expand the goal state before the planning time expires. 
 
+[[images/incomplete_path.png]]
+
 The published, incomplete path is the path to the best state found so far. Therefore, the robot is likely to proceed towards the goal and should eventually find a complete path. However, it is possible that the robot gets stuck. It can get into situations where it can never find a complete path before the planning time runs out. This will result in the robot moving around "randomly" and never making progress towards the goal. If that happens to you in a lot of situations, consider to lower the planning frequency and to enlarge the planning timeout to give the planner more time to find a path. A very weak PC might also cause this problem. 
